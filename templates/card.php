@@ -80,7 +80,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 				</p>
 			</div>
 			<?php
-				// If the user is not logged in, show a link to log in if the message doesn't already have one.
+				// If the user is not logged in, show a link to log in.
 				if ( ! is_user_logged_in() ) : ?>
 					<div class="<?php echo esc_attr( pmpro_get_element_class( 'pmpro_card_actions' ) ); ?>">
 						<?php esc_html_e( 'Already a member?', 'pmpro-downloads' ); ?> <a href="<?php echo esc_url( wp_login_url( get_permalink() ) ); ?>"><?php esc_html_e( 'Log in here', 'pmpro-downloads' ); ?></a>

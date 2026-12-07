@@ -223,7 +223,7 @@ function pmpro_downloads_get_levels_message( $template, $template_vars ) {
 	 *
 	 * @since TBD
 	 *
-	 * @param string $message     The message. May contain HTML.
+	 * @param string $message     The message. May contain inline HTML only, since it is printed inside a span, div or p element.
 	 * @param array  $level_names The names of the membership levels shown to non-members.
 	 * @param int    $post_id     The download post ID.
 	 * @param string $template    The template name (link, card, button).
