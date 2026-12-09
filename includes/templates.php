@@ -221,14 +221,17 @@ function pmpro_downloads_get_levels_message( $template, $template_vars ) {
 	/**
 	 * Filter the message shown to non-members on a locked download.
 	 *
+	 * The card template already shows its own "Log in here" link to logged-out users,
+	 * so a login link added here would appear twice on cards.
+	 *
 	 * @since TBD
 	 *
 	 * @param string $message     The message. May contain inline HTML only, since it is printed inside a span, div or p element.
-	 * @param array  $level_names The names of the membership levels shown to non-members.
+	 * @param array  $level_names The names of the membership levels shown to non-members. Unescaped; escape before adding to $message.
 	 * @param int    $post_id     The download post ID.
 	 * @param string $template    The template name (link, card, button).
 	 */
-	return apply_filters( 'pmpro_downloads_levels_message', $message, $template_vars['level_names'], $template_vars['post_id'], $template );
+	return apply_filters( 'pmpro_downloads_levels_message', $message, $template_vars['level_names'] ?? array(), $template_vars['post_id'] ?? 0, $template );
 }
 
 /**
