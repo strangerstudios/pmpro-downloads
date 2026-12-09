@@ -194,7 +194,7 @@ function pmpro_downloads_get_no_access_url( $level_ids ) {
 /**
  * Get the message shown to non-members on a locked download listing the levels that have access.
  *
- * @since TBD
+ * @since 1.2.2
  *
  * @param string $template      The template name (link, card, button).
  * @param array  $template_vars The template variables passed to the template.
@@ -224,7 +224,7 @@ function pmpro_downloads_get_levels_message( $template, $template_vars ) {
 	 * The card template already shows its own "Log in here" link to logged-out users,
 	 * so a login link added here would appear twice on cards.
 	 *
-	 * @since TBD
+	 * @since 1.2.2
 	 *
 	 * @param string $message     The message. May contain inline HTML only, since it is printed inside a span, div or p element.
 	 * @param array  $level_names The names of the membership levels shown to non-members. Unescaped; escape before adding to $message.
