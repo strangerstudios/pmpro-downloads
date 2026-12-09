@@ -2,40 +2,40 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Paid Memberships Pro - Downloads Add On 1.2.1\n"
-"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
-"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-01T16:54:09+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-09T16:43:27+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Downloads Add On 1.2.2\n"
+"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-downloads\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: pmpro-downloads.php
+#: pmpro-downloads.php:3
 msgid "Paid Memberships Pro - Downloads Add On"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: pmpro-downloads.php
+#: pmpro-downloads.php:4
 msgid "https://www.paidmembershipspro.com/add-ons/pmpro-downloads/"
 msgstr ""
 
 #. Description of the plugin
-#: pmpro-downloads.php
+#: pmpro-downloads.php:5
 msgid "Create restricted file downloads for members."
 msgstr ""
 
 #. Author of the plugin
-#: pmpro-downloads.php
+#: pmpro-downloads.php:7
 msgid "Paid Memberships Pro"
 msgstr ""
 
 #. Author URI of the plugin
-#: pmpro-downloads.php
+#: pmpro-downloads.php:8
 msgid "https://www.paidmembershipspro.com"
 msgstr ""
 
@@ -68,13 +68,13 @@ msgstr ""
 #: includes/post-types.php:17
 #: includes/post-types.php:43
 #: templates/card.php:40
+#: templates/card.php:45
 #: blocks/build/download/index.js:1
 #: blocks/src/download/edit.js:74
 #: blocks/src/download/edit.js:90
-#: includes/emails.php:78
-#: templates/card.php:45
 #: blocks/src/download/edit.js:79
 #: blocks/src/download/edit.js:95
+#: includes/emails.php:78
 #: includes/emails.php:76
 msgid "Download"
 msgstr ""
@@ -290,11 +290,12 @@ msgstr ""
 
 #. translators: %s: membership level name(s)
 #: templates/button.php:42
-#: templates/link.php:41
 #: templates/button.php:47
-#: templates/link.php:47
 #: templates/button.php:48
+#: templates/link.php:41
+#: templates/link.php:47
 #: templates/link.php:48
+#: includes/templates.php:211
 #, php-format
 msgid "Requires %s membership"
 msgstr ""
@@ -303,68 +304,74 @@ msgstr ""
 #: templates/card.php:65
 #: templates/card.php:70
 #: templates/card.php:71
+#: includes/templates.php:208
 #, php-format
 msgid "You must be a %s member to access this download."
 msgstr ""
 
 #. translators: %s: membership level name(s)
 #: templates/card.php:65
-#: templates/link.php:41
 #: templates/card.php:70
-#: templates/link.php:47
 #: templates/card.php:71
+#: templates/link.php:41
+#: templates/link.php:47
 #: templates/link.php:48
+#: includes/templates.php:205
 msgid "or"
 msgstr ""
 
 #: templates/card.php:72
 #: templates/card.php:77
 #: templates/card.php:81
+#: templates/card.php:74
 msgid "Join Now"
 msgstr ""
 
 #: templates/card.php:74
 #: templates/card.php:79
 #: templates/card.php:83
+#: templates/card.php:76
 msgid "View Membership Levels"
 msgstr ""
 
 #: templates/card.php:84
 #: templates/card.php:89
 #: templates/card.php:93
+#: templates/card.php:86
 msgid "Already a member?"
 msgstr ""
 
 #: templates/card.php:84
 #: templates/card.php:89
 #: templates/card.php:93
+#: templates/card.php:86
 msgid "Log in here"
 msgstr ""
 
 #: blocks/build/download-library/index.js:1
 #: blocks/build/download/index.js:1
 #: blocks/src/download-library/edit.js:21
+#: blocks/src/download-library/edit.js:54
 #: blocks/src/download/edit.js:50
 #: blocks/src/download/edit.js:55
-#: blocks/src/download-library/edit.js:54
 msgid "Link"
 msgstr ""
 
 #: blocks/build/download-library/index.js:1
 #: blocks/build/download/index.js:1
 #: blocks/src/download-library/edit.js:22
+#: blocks/src/download-library/edit.js:55
 #: blocks/src/download/edit.js:51
 #: blocks/src/download/edit.js:56
-#: blocks/src/download-library/edit.js:55
 msgid "Card"
 msgstr ""
 
 #: blocks/build/download-library/index.js:1
 #: blocks/build/download/index.js:1
 #: blocks/src/download-library/edit.js:23
+#: blocks/src/download-library/edit.js:56
 #: blocks/src/download/edit.js:52
 #: blocks/src/download/edit.js:57
-#: blocks/src/download-library/edit.js:56
 msgid "Button"
 msgstr ""
 
@@ -384,19 +391,19 @@ msgstr ""
 #: blocks/build/download/index.js:1
 #: blocks/src/download-library/edit.js:34
 #: blocks/src/download-library/edit.js:40
-#: blocks/src/download/edit.js:57
-#: blocks/src/download/edit.js:62
 #: blocks/src/download-library/edit.js:67
 #: blocks/src/download-library/edit.js:73
+#: blocks/src/download/edit.js:57
+#: blocks/src/download/edit.js:62
 msgid "Title"
 msgstr ""
 
 #: blocks/build/download-library/index.js:1
 #: blocks/build/download/index.js:1
 #: blocks/src/download-library/edit.js:35
+#: blocks/src/download-library/edit.js:68
 #: blocks/src/download/edit.js:58
 #: blocks/src/download/edit.js:63
-#: blocks/src/download-library/edit.js:68
 msgid "Filename"
 msgstr ""
 
@@ -427,9 +434,9 @@ msgstr ""
 #: blocks/build/download-library/index.js:1
 #: blocks/build/download/index.js:1
 #: blocks/src/download-library/edit.js:55
+#: blocks/src/download-library/edit.js:88
 #: blocks/src/download/edit.js:96
 #: blocks/src/download/edit.js:101
-#: blocks/src/download-library/edit.js:88
 msgid "Template"
 msgstr ""
 
@@ -454,18 +461,18 @@ msgstr ""
 #: blocks/build/download-library/index.js:1
 #: blocks/build/download/index.js:1
 #: blocks/src/download-library/edit.js:77
+#: blocks/src/download-library/edit.js:110
 #: blocks/src/download/edit.js:103
 #: blocks/src/download/edit.js:108
-#: blocks/src/download-library/edit.js:110
 msgid "Label"
 msgstr ""
 
 #: blocks/build/download-library/index.js:1
 #: blocks/build/download/index.js:1
 #: blocks/src/download-library/edit.js:78
+#: blocks/src/download-library/edit.js:111
 #: blocks/src/download/edit.js:104
 #: blocks/src/download/edit.js:109
-#: blocks/src/download-library/edit.js:111
 msgid "Display the download title or the filename."
 msgstr ""
 
@@ -750,9 +757,11 @@ msgstr ""
 
 #: templates/button.php:50
 #: templates/link.php:50
+#: includes/templates.php:217
 msgid "Requires membership"
 msgstr ""
 
 #: templates/card.php:73
+#: includes/templates.php:215
 msgid "You must be a member to access this download."
 msgstr ""
