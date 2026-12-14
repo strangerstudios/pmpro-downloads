@@ -1,7 +1,7 @@
 === Paid Memberships Pro: Downloads Add On ===
 Contributors: strangerstudios, dparker1005
 Tags: pmpro, paid memberships pro, members, memberships, downloads, files, restricted
-Requires at least: 5.0
+Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.2.2
