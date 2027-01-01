@@ -12,9 +12,9 @@ For more information please visit [https://www.paidmembershipspro.com/add-ons/pm
 ## Installation ##
 For detailed installation steps, visit the [documentation](https://www.paidmembershipspro.com/add-ons/pmpro-downloads/) page.
 
-1. Download the current development ZIP file directly: `https://github.com/strangerstudios/pmpro-downloads/archive/dev.zip`
+1. Download the current development ZIP file directly: `https://github.com/strangerstudios/pmpro-downloads/archive/main.zip`
 
-**Please ensure that once installing this version of the plugin to remove `-dev` from the plugin's folder name.**
+**Please ensure that once installing this version of the plugin to remove `-main` from the plugin's folder name.**
 
 ## Bugs ##
 If you find an issue/bug, let us know by [creating a detailed GitHub issue](https://github.com/strangerstudios/pmpro-downloads/issues/new).
@@ -23,7 +23,7 @@ If you find an issue/bug, let us know by [creating a detailed GitHub issue](http
 This is a developer's portal for Paid Memberships Pro - Downloads Add On. We do not offer support on this channel. **Any support related questions should be directed to [paidmembershipspro.com/support](https://www.paidmembershipspro.com/support/).**
 
 ## Contributing to Paid Memberships Pro - Downloads Add On ##
-We encourage and welcome any contribution to Paid Memberships Pro - Downloads Add On. Please read the [guidelines for contributing](https://github.com/strangerstudios/pmpro-downloads/blob/dev/.github/CONTRIBUTING.md) to this repository.
+We encourage and welcome any contribution to Paid Memberships Pro - Downloads Add On. Please read the [guidelines for contributing](https://github.com/strangerstudios/pmpro-downloads/blob/main/.github/CONTRIBUTING.md) to this repository.
 
 There are various **ways to the help development** of Paid Memberships Pro - Downloads Add On:
 
