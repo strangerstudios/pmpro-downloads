@@ -167,6 +167,25 @@ function pmpro_downloads_plugin_row_meta( $links, $file ) {
 add_filter( 'plugin_row_meta', 'pmpro_downloads_plugin_row_meta', 10, 2 );
 
 /**
+ * Add a link to the plugin action links.
+ *
+ * @since TBD
+ *
+ * @param array $links The existing plugin action links.
+ * @return array The updated plugin action links.
+ */
+function pmpro_downloads_plugin_action_links( $links ) {
+	if ( current_user_can( 'edit_pages' ) ) {
+		$new_links = array(
+			'<a href="' . esc_url( admin_url( 'edit.php?post_type=pmpro_download' ) ) . '">' . esc_html__( 'View Downloads', 'pmpro-downloads' ) . '</a>',
+		);
+		$links = array_merge( $new_links, $links );
+	}
+	return $links;
+}
+add_filter( 'plugin_action_links_' . PMPRO_DOWNLOADS_BASENAME, 'pmpro_downloads_plugin_action_links' );
+
+/**
  * Enqueue frontend styles for download templates.
  *
  * @since 1.0
